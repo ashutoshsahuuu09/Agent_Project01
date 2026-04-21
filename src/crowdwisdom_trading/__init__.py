@@ -1,0 +1,1 @@
+"""CrowdWisdomTrading prediction agents package."""
